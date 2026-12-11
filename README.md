@@ -10,7 +10,12 @@
 </p>
 
 ---
-
+<p align="center">
+  <a href="https://realisticnode.com/kombucha" target="_blank">
+    <img src="https://cdn.modrinth.com/data/cached_images/ab0d73704747caf12830471ba7355c3ce2150a72.png" alt="Kombucha"
+width="100%">
+  </a>
+</p>
 Create: Security adds security cameras, monitor walls and alarms that actually work. The displays render the world live, so what you see on a monitor is the real view from that camera. Set up a network, build yourself a proper security room, and finally find out who keeps stealing from your vaults.
 
 Then lock the place down. Keycard readers and code locks on every door, obsidian containers nobody else can break, and kinetic turrets that rise out of the floor when someone gets too close.
@@ -175,7 +180,9 @@ A lot of blocks also have Ponder scenes, so if you get stuck, just hold W while 
 <details>
 <summary><b>Does it work with shaders?</b></summary>
 
-From version 1.2.0 our mod will work with shaders and have better compatibility with sodium, but currently isn't compatible with shaders. We are currently working on in and we will manage to fix it.
+From version 1.2.0 **YES**
+<p><b>IMPORTANT:</b>
+because how iris works turn off motion blur and TAA or turn off shadedcamerafeed in the mod config</p>
 
 </details>
 <details>
@@ -214,7 +221,12 @@ Shoot us an email at <a href="mailto:kombuchamods@gmail.com">kombuchamods@gmail.
 </details>
 
 ---
-
+<p align="center">
+  <a href="https://realisticnode.com/kombucha" target="_blank">
+    <img src="https://cdn.modrinth.com/data/cached_images/ab0d73704747caf12830471ba7355c3ce2150a72.png" alt="Kombucha"
+width="100%">
+  </a>
+</p>
 <p align="center">
 Found a bug or have an idea? <a href="https://github.com/Kombucha-Works/Create-Security/issues">Open an issue on GitHub.</a>
 <br><br>

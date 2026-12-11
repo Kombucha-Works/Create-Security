@@ -16,6 +16,8 @@
 width="100%">
   </a>
 </p>
+
+---
 Create: Security adds security cameras, monitor walls and alarms that actually work. The displays render the world live, so what you see on a monitor is the real view from that camera. Set up a network, build yourself a proper security room, and finally find out who keeps stealing from your vaults.
 
 Then lock the place down. Keycard readers and code locks on every door, obsidian containers nobody else can break, and kinetic turrets that rise out of the floor when someone gets too close.
@@ -227,6 +229,8 @@ Shoot us an email at <a href="mailto:kombuchamods@gmail.com">kombuchamods@gmail.
 width="100%">
   </a>
 </p>
+
+---
 <p align="center">
 Found a bug or have an idea? <a href="https://github.com/Kombucha-Works/Create-Security/issues">Open an issue on GitHub.</a>
 <br><br>
